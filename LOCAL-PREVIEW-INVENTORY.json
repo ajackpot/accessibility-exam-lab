@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
   "kind": "public_service_runtime_inventory",
-  "bankVersion": "2026.11.19-wcag-kwcag.release.1",
-  "bankSha256": "4d84f6ffc9de5cc16f253d59162645211f746a5f7bc1bbd24f318478bb908ce9",
-  "writtenQuestions": 1523,
-  "regularWrittenQuestions": 1513,
+  "bankVersion": "2026.12.14-iat-research.release.1",
+  "bankSha256": "d8d4ada1270d2d7bc7a552d03133f1ad718508ab189210eaca56e89eda8e2e96",
+  "writtenQuestions": 1543,
+  "regularWrittenQuestions": 1533,
   "testOnlyWrittenQuestions": 10,
-  "writtenLinkedOptions": 7581,
+  "writtenLinkedOptions": 7681,
   "practicalTasks": 10,
   "regularPracticalTasks": 10,
   "testOnlyPracticalTasks": 0,
-  "freshWrittenQuestions": 1515,
-  "freshRegularWrittenQuestions": 1505,
+  "freshWrittenQuestions": 1535,
+  "freshRegularWrittenQuestions": 1525,
   "freshTestOnlyWrittenQuestions": 10,
   "freshPracticalTasks": 10,
   "freshRegularPracticalTasks": 10,
   "freshTestOnlyPracticalTasks": 0,
-  "freshWrittenLinkedOptions": 7542,
-  "writtenLevelVersion": "wk18.3",
+  "freshWrittenLinkedOptions": 7642,
+  "writtenLevelVersion": "iat26.1",
   "writtenLevelMockAvailability": {
     "all": {
       "ready": true,
@@ -25,7 +25,7 @@
         {
           "id": "s1",
           "name": "웹접근성 표준 개론",
-          "count": 208
+          "count": 216
         },
         {
           "id": "s2",
@@ -35,17 +35,17 @@
         {
           "id": "s3",
           "name": "HTML 개론",
-          "count": 318
+          "count": 322
         },
         {
           "id": "s4",
           "name": "CSS/스크립트 개론",
-          "count": 308
+          "count": 310
         },
         {
           "id": "s5",
           "name": "정보접근성 개론",
-          "count": 272
+          "count": 278
         }
       ]
     },
@@ -95,7 +95,7 @@
         {
           "id": "s3",
           "name": "HTML 개론",
-          "count": 247
+          "count": 248
         },
         {
           "id": "s4",
@@ -105,7 +105,7 @@
         {
           "id": "s5",
           "name": "정보접근성 개론",
-          "count": 124
+          "count": 125
         }
       ]
     },
@@ -115,7 +115,7 @@
         {
           "id": "s1",
           "name": "웹접근성 표준 개론",
-          "count": 80
+          "count": 88
         },
         {
           "id": "s2",
@@ -125,17 +125,17 @@
         {
           "id": "s3",
           "name": "HTML 개론",
-          "count": 23
+          "count": 26
         },
         {
           "id": "s4",
           "name": "CSS/스크립트 개론",
-          "count": 38
+          "count": 40
         },
         {
           "id": "s5",
           "name": "정보접근성 개론",
-          "count": 44
+          "count": 49
         }
       ]
     }
@@ -159,9 +159,9 @@
         },
         {
           "level": "master",
-          "total": 83,
-          "newSession": 80,
-          "mockRegularUnique": 80
+          "total": 91,
+          "newSession": 88,
+          "mockRegularUnique": 88
         }
       ]
     },
@@ -201,15 +201,15 @@
         },
         {
           "level": "pro",
-          "total": 255,
-          "newSession": 254,
-          "mockRegularUnique": 247
+          "total": 256,
+          "newSession": 255,
+          "mockRegularUnique": 248
         },
         {
           "level": "master",
-          "total": 23,
-          "newSession": 23,
-          "mockRegularUnique": 23
+          "total": 26,
+          "newSession": 26,
+          "mockRegularUnique": 26
         }
       ]
     },
@@ -231,9 +231,9 @@
         },
         {
           "level": "master",
-          "total": 40,
-          "newSession": 40,
-          "mockRegularUnique": 38
+          "total": 42,
+          "newSession": 42,
+          "mockRegularUnique": 40
         }
       ]
     },
@@ -249,26 +249,24 @@
         },
         {
           "level": "pro",
-          "total": 133,
-          "newSession": 131,
-          "mockRegularUnique": 124
+          "total": 134,
+          "newSession": 132,
+          "mockRegularUnique": 125
         },
         {
           "level": "master",
-          "total": 45,
-          "newSession": 44,
-          "mockRegularUnique": 44
+          "total": 50,
+          "newSession": 49,
+          "mockRegularUnique": 49
         }
       ]
     }
   ],
   "localIntegration": {
-    "statusAtPreparation": "automated_verification_complete_local_ui_not_run_publication_authorized",
-    "preparedAt": "2026-11-10T16:53:32.747075+00:00",
-    "statement": "이 파일 준비 시점의 실제 검사 범위와 게시 승인 상태를 기록합니다. 로컬 UI 검사의 미실행 여부는 검증 설명을 따릅니다. 실제 공개 성공과 공개 UI 검증은 별도이며 이 파일은 그 결과를 주장하지 않습니다.",
-    "baseCommit": "f1c7d9d37efc42b24c3d948b227a62dd3ee247e3",
-    "baseBankVersion": "2026.11.05-explanation-haeyo.local.3",
-    "publicationAuthorized": true
+    "status": "content_validated",
+    "baseCommit": "c598565d34b60f0b71b4b25b87d65b33261eae1a",
+    "baseBankVersion": "2026.11.19-wcag-kwcag.release.1",
+    "baseBankSha256": "4d84f6ffc9de5cc16f253d59162645211f746a5f7bc1bbd24f318478bb908ce9"
   },
   "conceptExpansion": {
     "addedWritten": 459,
@@ -289,8 +287,8 @@
     },
     {
       "path": "data/manifest.json",
-      "bytes": 547,
-      "sha256": "1fbe0aa5cb3d30f88cfee7dbdf754d6f88f0368218cc32526e06f405fa7ad1ad"
+      "bytes": 525,
+      "sha256": "30a4e035290d91bcdda94ce1c7938cb52a347b7523a6b1701204a35194201988"
     },
     {
       "path": "data/releases/2026.10.28-material-placement.m02.1-service.1/bank.json",
@@ -323,6 +321,11 @@
       "sha256": "4d84f6ffc9de5cc16f253d59162645211f746a5f7bc1bbd24f318478bb908ce9"
     },
     {
+      "path": "data/releases/2026.12.14-iat-research.release.1/bank.json",
+      "bytes": 8041685,
+      "sha256": "d8d4ada1270d2d7bc7a552d03133f1ad718508ab189210eaca56e89eda8e2e96"
+    },
+    {
       "path": "docs/NVDA-CHECKLIST.md",
       "bytes": 10519,
       "sha256": "d58688e64f750f959a043522e2d0aa2854af459ee6e931ef170e9c183ee475a4"
@@ -334,23 +337,23 @@
     },
     {
       "path": "index.html",
-      "bytes": 2451,
-      "sha256": "f9bb2ecba31ecfe5af0dbca3cd9db522ec949b81dfcfe5f9032ace84e8329cdc"
+      "bytes": 2475,
+      "sha256": "bae5df638e84c07061a3e8701a93c7c942e3b9340e1168aec0872cb7278073ac"
     },
     {
       "path": "src/app.js",
-      "bytes": 143983,
-      "sha256": "4854bca625c2ede9067ce23afc7f2aabf140e5bdb43d0be067d5842eabeed54f"
+      "bytes": 144103,
+      "sha256": "4b1c4b8a9899d65321e04cb4e0cff84f05b838be59a0af475072527600f3aaab"
     },
     {
       "path": "src/backup.js",
-      "bytes": 13217,
-      "sha256": "c1e62d403bdf31f87ea390b9e3c687627a6f4ba2657f54005313b0e527c178ab"
+      "bytes": 13265,
+      "sha256": "808a5c8e13f66f7f49711ce097f88330d2345fd53f11cce9a666b89653ab17eb"
     },
     {
       "path": "src/domain.js",
-      "bytes": 68284,
-      "sha256": "c501da37894a2ab5d2ef02d95e55da4ed35b29999de605c9827820907e7548ed"
+      "bytes": 68308,
+      "sha256": "6fd8f90601c02524eb9cb66fc035a6e330006e4299999e6fc2e0d78572f41b71"
     },
     {
       "path": "src/legacy-materials.js",
@@ -399,23 +402,23 @@
     },
     {
       "path": "src/storage.js",
-      "bytes": 9477,
-      "sha256": "c261cf22589955d8e50e80b73a2f89ced6eb7e5c3cb24d4f37de0f145cfd128b"
+      "bytes": 9501,
+      "sha256": "35ad7810d8e7a2e20a2de86877871857b8021e7ce44b57063901366c5cb8ac96"
     },
     {
       "path": "src/workflows.js",
-      "bytes": 7361,
-      "sha256": "1b86e5761d69c890722e4b4696ac32e6b74b46716d631861e135420d5025d544"
+      "bytes": 7409,
+      "sha256": "1ab3ac2241b1cb424a43b62b87f2bdfa500bac683db6bb9707ebc17eaf177fb7"
     },
     {
       "path": "src/written-level-map.js",
-      "bytes": 399605,
-      "sha256": "f2b7eb210bc4b27615aa76ccdbacff1acfef02b57c324b2f7adc90c8b313e52f"
+      "bytes": 401722,
+      "sha256": "2dcea3265f869d6226de141f7893729bf93c7e2a143bc637921d8f84721e4c85"
     },
     {
       "path": "src/written-levels.js",
-      "bytes": 2844,
-      "sha256": "2664ce69489087498f3735ee7c44116a42fce390b999a442617dc34667737398"
+      "bytes": 2952,
+      "sha256": "2621f1dd6c275763e34f4fd57ad71188ea18d1ea2aa7920945bdbb29e5b8520f"
     },
     {
       "path": "style.css",
@@ -460,5 +463,11 @@
     },
     "wholeUnderstandingDocumentsClaimedRead": 0,
     "scope": "KWCAG2.2 KS X OT0003:2022 and WCAG2.2 W3C Recommendation2024-12-12; specified clauses only"
+  },
+  "iatResearch": {
+    "addedWritten": 20,
+    "addedOptions": 100,
+    "addedSources": 37,
+    "existingRecordsUnchanged": true
   }
 }

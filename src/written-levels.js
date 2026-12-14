@@ -1,7 +1,7 @@
-import {WRITTEN_LEVEL_MAP,EDITORIAL_WRITTEN_LEVEL_MAP} from './written-level-map.js?v=m02-placement-001&copy=ux-001&concepts=ce03-20261110&placement=mp01-20261111&comparison=wk18-20261118c';
+import {WRITTEN_LEVEL_MAP,EDITORIAL_WRITTEN_LEVEL_MAP,IAT_RESEARCH_WRITTEN_LEVEL_MAP} from './written-level-map.js?v=m02-placement-001&copy=ux-001&concepts=ce03-20261110&placement=mp01-20261111&comparison=wk18-20261118c&research=iat26-20261214';
 
 /** Scope depth, not cognitive ability or the historical numeric difficulty. */
-export const WRITTEN_LEVEL_VERSION='wk18.3';
+export const WRITTEN_LEVEL_VERSION='iat26.1';
 export const WRITTEN_LEVEL_OPTIONS=Object.freeze([
   Object.freeze(['all','무작위 (전체 난이도 혼합)']),Object.freeze(['basic','Basic']),
   Object.freeze(['pro','Pro']),Object.freeze(['master','Master'])
@@ -19,7 +19,7 @@ export function writtenLevelDescription(subjectId,level){return WRITTEN_LEVEL_DE
 /** Exact reviewed revision only. Unknown/changed questions have no inferred level. */
 export function writtenLevelFor(question){
   if(question?.type!=='written')return null;
-  const rows=[WRITTEN_LEVEL_MAP[question.questionId],EDITORIAL_WRITTEN_LEVEL_MAP[question.questionId]];
+  const rows=[WRITTEN_LEVEL_MAP[question.questionId],EDITORIAL_WRITTEN_LEVEL_MAP[question.questionId],IAT_RESEARCH_WRITTEN_LEVEL_MAP[question.questionId]];
   const row=rows.find(row=>row&&row.revision===question.revision&&row.templateId===question.templateId&&row.learningGoalRevision===question.learningGoalRevision);
   return row?row.level:null;
 }

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "bankVersion": "2026.11.19-wcag-kwcag.release.1",
-  "releasedAt": "2026-11-19T02:09:25.903444+00:00",
-  "file": "releases/2026.11.19-wcag-kwcag.release.1/bank.json",
-  "sha256": "4d84f6ffc9de5cc16f253d59162645211f746a5f7bc1bbd24f318478bb908ce9",
-  "changeSummary": "WCAG 2.2와 KWCAG 2.2의 요구·예외·공식 해설 차이를 다루는 필기19문항과 연결 선택지95개를 추가했어요. 기존 필기1504문항·실기10과제·학습 기록과 제외 정책은 보존했어요.",
+  "bankVersion": "2026.12.14-iat-research.release.1",
+  "releasedAt": "2026-12-14T06:49:10.999922+00:00",
+  "file": "releases/2026.12.14-iat-research.release.1/bank.json",
+  "sha256": "d8d4ada1270d2d7bc7a552d03133f1ad718508ab189210eaca56e89eda8e2e96",
+  "changeSummary": "검증한 발표 후속 연구에서 ARIA·미디어·평가 증거·WCAG·국내 모바일 기준 필기 20문항을 추가했어요. 기존 필기와 실기, 학습 기록은 그대로 유지해요.",
   "finalRelease": false
 }
